@@ -13,7 +13,4 @@ Features and Updated Schedule
 Others
 * CSS, UX Design
 
-Video Links
-* https://youtu.be/SKa30d17oe4 (Customer Features)
-* https://youtu.be/0BswpZU7tX8 (Restaurant, Review Features)
 
